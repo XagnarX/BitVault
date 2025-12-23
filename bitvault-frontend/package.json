@@ -1,0 +1,34 @@
+{
+  "name": "bitvault-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "eslint",
+    "pm2:start": "./pm2.sh start",
+    "pm2:stop": "./pm2.sh stop",
+    "pm2:restart": "./pm2.sh restart",
+    "pm2:status": "./pm2.sh status",
+    "pm2:logs": "./pm2.sh logs",
+    "pm2:deploy": "./pm2.sh deploy",
+    "pm2:setup": "./pm2.sh setup"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "next": "14.2.18",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.18",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

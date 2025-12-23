@@ -1,0 +1,121 @@
+2025/11/11 16:32:41 ✅ Loaded mock transactions from mock_transactions.json
+2025/11/11 16:32:41    📍 bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20: 12 transactions
+2025/11/11 16:32:41    📍 tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx: 9 transactions
+2025/11/11 16:32:41 ✅ Loaded mock balance config: bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20 -> vBTC=808.81800000, matured=99.90000000, pending=708.91800000
+2025/11/11 16:32:41 ✅ Loaded mock balance config: tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx -> vBTC=666.60000000, matured=50.50000000, pending=30.30000000
+2025/11/11 16:32:41 Starting BitVault Backend (Mock Mode: true)
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health                   --> main.setupRoutes.func1 (4 handlers)
+✅ Initialized mock user: bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20 (ID: 1)
+   - vBTC Balance: 808.81800000
+   - Matured Returns: 99.90000000 BTC
+   - Pending Returns: 708.91800000 BTC
+   - Initialized 12 mock transactions
+✅ Initialized mock user: tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx (ID: 2)
+   - vBTC Balance: 666.60000000
+   - Matured Returns: 50.50000000 BTC
+   - Pending Returns: 30.30000000 BTC
+   - Initialized 9 mock transactions
+[GIN-debug] POST   /api/v1/auth/nonce        --> bitvault-backend/internal/api.(*AuthHandler).GetNonce-fm (4 handlers)
+[GIN-debug] POST   /api/v1/auth/verify       --> bitvault-backend/internal/api.(*AuthHandler).VerifySignature-fm (4 handlers)
+[GIN-debug] GET    /api/v1/metrics/realtime  --> bitvault-backend/internal/api.(*MetricsHandler).GetRealtime-fm (4 handlers)
+[GIN-debug] GET    /api/v1/defi/protocols    --> bitvault-backend/internal/api.(*DeFiHandler).GetProtocols-fm (4 handlers)
+[GIN-debug] POST   /api/v1/stake             --> bitvault-backend/internal/api.(*StakeHandler).CreateStake-fm (5 handlers)
+[GIN-debug] GET    /api/v1/stake/balance     --> bitvault-backend/internal/api.(*StakeHandler).GetBalance-fm (5 handlers)
+[GIN-debug] GET    /api/v1/stake/history     --> bitvault-backend/internal/api.(*StakeHandler).GetHistory-fm (5 handlers)
+[GIN-debug] GET    /api/v1/stake/:id         --> bitvault-backend/internal/api.(*StakeHandler).GetDetail-fm (5 handlers)
+[GIN-debug] POST   /api/v1/withdrawal        --> bitvault-backend/internal/api.(*WithdrawalHandler).CreateWithdrawal-fm (5 handlers)
+[GIN-debug] GET    /api/v1/withdrawal/history --> bitvault-backend/internal/api.(*WithdrawalHandler).GetHistory-fm (5 handlers)
+[GIN-debug] GET    /api/v1/transactions/history --> bitvault-backend/internal/api.(*TransactionHandler).GetHistory-fm (5 handlers)
+2025/11/11 16:32:41 Routes initialized successfully
+2025/11/11 16:32:41 Server starting on port 10112...
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :10112
+2025/11/11 16:33:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:33:07 | 200 |     439.292µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:34:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:34:07 | 200 |      86.834µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:35:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:35:07 | 200 |     472.208µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:36:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:36:07 | 200 |     106.291µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:36:35 Generated nonce for wallet: bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20
+[GIN] 2025/11/11 - 16:36:35 | 200 |     172.083µs |             ::1 | POST     "/api/v1/auth/nonce"
+[GIN] 2025/11/11 - 16:36:35 | 400 |      24.084µs |             ::1 | POST     "/api/v1/auth/verify"
+2025/11/11 16:36:35 🔓 [JWT Validate] Validating token...
+2025/11/11 16:36:35    Token: null
+2025/11/11 16:36:35    └─ ❌ Token parsing failed: token is malformed: token contains an invalid number of segments
+[GIN] 2025/11/11 - 16:36:35 | 401 |      59.125µs |             ::1 | GET      "/api/v1/stake/balance"
+2025/11/11 16:37:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:37:07 | 200 |       63.25µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:38:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:38:07 | 200 |       87.75µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:39:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:39:07 | 200 |     164.958µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:39:34 Generated nonce for wallet: bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20
+[GIN] 2025/11/11 - 16:39:34 | 200 |     130.959µs |             ::1 | POST     "/api/v1/auth/nonce"
+[GIN] 2025/11/11 - 16:39:34 | 400 |      24.667µs |             ::1 | POST     "/api/v1/auth/verify"
+2025/11/11 16:39:34 🔓 [JWT Validate] Validating token...
+2025/11/11 16:39:34    Token: null
+2025/11/11 16:39:34    └─ ❌ Token parsing failed: token is malformed: token contains an invalid number of segments
+[GIN] 2025/11/11 - 16:39:34 | 401 |       47.75µs |             ::1 | GET      "/api/v1/stake/balance"
+2025/11/11 16:40:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:40:07 | 200 |     126.458µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:41:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:41:07 | 200 |          81µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:42:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:42:07 | 200 |     119.083µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:43:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:43:07 | 200 |      68.625µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:44:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:44:07 | 200 |        68.5µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:45:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:45:07 | 200 |     291.375µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:46:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:46:07 | 200 |     122.834µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:47:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:47:07 | 200 |      79.292µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:48:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:48:07 | 200 |          74µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:49:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:49:07 | 200 |      76.292µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:50:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:50:07 | 200 |      76.291µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:51:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:51:07 | 200 |     109.666µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:52:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:52:07 | 200 |     150.083µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:53:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:53:07 | 200 |     127.667µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:54:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:54:07 | 200 |       83.75µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:55:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:55:07 | 200 |      70.875µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:56:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:56:07 | 200 |      63.708µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:57:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:57:07 | 200 |     119.292µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:58:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:58:07 | 200 |     105.166µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:58:32 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:58:32 | 200 |       127.5µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 16:59:02 Retrieved realtime metrics
+[GIN] 2025/11/11 - 16:59:02 | 200 |     125.583µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 17:00:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 17:00:07 | 200 |      67.042µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 17:01:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 17:01:07 | 200 |     104.542µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 17:02:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 17:02:07 | 200 |      66.209µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 17:03:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 17:03:07 | 200 |     141.834µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 17:04:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 17:04:07 | 200 |     150.709µs |             ::1 | GET      "/api/v1/metrics/realtime"
+2025/11/11 17:05:07 Retrieved realtime metrics
+[GIN] 2025/11/11 - 17:05:07 | 200 |      81.167µs |             ::1 | GET      "/api/v1/metrics/realtime"

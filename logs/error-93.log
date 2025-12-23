@@ -1,0 +1,160 @@
+2025-10-19 18:00:28 +08:00: npm error code ENOENT
+2025-10-19 18:00:28 +08:00: npm error syscall open
+2025-10-19 18:00:28 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:28 +08:00: npm error errno -2
+2025-10-19 18:00:28 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:28 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:28 +08:00: 2025-10-19 18:00:28 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_28_336Z-debug-0.log
+2025-10-19 18:00:28 +08:00: npm error code ENOENT
+2025-10-19 18:00:28 +08:00: npm error syscall open
+2025-10-19 18:00:28 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:28 +08:00: npm error errno -2
+2025-10-19 18:00:28 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:28 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:28 +08:00: 2025-10-19 18:00:28 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_28_438Z-debug-0.log
+2025-10-19 18:00:28 +08:00: npm error code ENOENT
+2025-10-19 18:00:28 +08:00: npm error syscall open
+2025-10-19 18:00:28 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:28 +08:00: npm error errno -2
+2025-10-19 18:00:28 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:28 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:28 +08:00: 2025-10-19 18:00:28 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_28_536Z-debug-0.log
+2025-10-19 18:00:28 +08:00: npm error code ENOENT
+2025-10-19 18:00:28 +08:00: npm error syscall open
+2025-10-19 18:00:28 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:28 +08:00: npm error errno -2
+2025-10-19 18:00:28 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:28 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:28 +08:00: 2025-10-19 18:00:28 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_28_634Z-debug-0.log
+2025-10-19 18:00:28 +08:00: npm error code ENOENT
+2025-10-19 18:00:28 +08:00: npm error syscall open
+2025-10-19 18:00:28 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:28 +08:00: npm error errno -2
+2025-10-19 18:00:28 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:28 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:28 +08:00: 2025-10-19 18:00:28 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_28_732Z-debug-0.log
+2025-10-19 18:00:28 +08:00: npm error code ENOENT
+2025-10-19 18:00:28 +08:00: npm error syscall open
+2025-10-19 18:00:28 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:28 +08:00: npm error errno -2
+2025-10-19 18:00:28 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:28 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:28 +08:00: 2025-10-19 18:00:28 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_28_832Z-debug-0.log
+2025-10-19 18:00:28 +08:00: npm error code ENOENT
+2025-10-19 18:00:28 +08:00: npm error syscall open
+2025-10-19 18:00:28 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:28 +08:00: npm error errno -2
+2025-10-19 18:00:28 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:28 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:28 +08:00: 2025-10-19 18:00:28 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_28_934Z-debug-0.log
+2025-10-19 18:00:29 +08:00: npm error code ENOENT
+2025-10-19 18:00:29 +08:00: npm error syscall open
+2025-10-19 18:00:29 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:29 +08:00: npm error errno -2
+2025-10-19 18:00:29 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:29 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:29 +08:00: 2025-10-19 18:00:29 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_29_061Z-debug-0.log
+2025-10-19 18:00:29 +08:00: npm error code ENOENT
+2025-10-19 18:00:29 +08:00: npm error syscall open
+2025-10-19 18:00:29 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:29 +08:00: npm error errno -2
+2025-10-19 18:00:29 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:29 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:29 +08:00: 2025-10-19 18:00:29 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_29_164Z-debug-0.log
+2025-10-19 18:00:29 +08:00: npm error code ENOENT
+2025-10-19 18:00:29 +08:00: npm error syscall open
+2025-10-19 18:00:29 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:29 +08:00: npm error errno -2
+2025-10-19 18:00:29 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:29 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:29 +08:00: 2025-10-19 18:00:29 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_29_262Z-debug-0.log
+2025-10-19 18:00:35 +08:00: npm error code ENOENT
+2025-10-19 18:00:35 +08:00: npm error syscall open
+2025-10-19 18:00:35 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:35 +08:00: npm error errno -2
+2025-10-19 18:00:35 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:35 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:35 +08:00: 2025-10-19 18:00:35 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_35_401Z-debug-0.log
+2025-10-19 18:00:35 +08:00: npm error code ENOENT
+2025-10-19 18:00:35 +08:00: npm error syscall open
+2025-10-19 18:00:35 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:35 +08:00: npm error errno -2
+2025-10-19 18:00:35 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:35 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:35 +08:00: 2025-10-19 18:00:35 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_35_496Z-debug-0.log
+2025-10-19 18:00:35 +08:00: npm error code ENOENT
+2025-10-19 18:00:35 +08:00: npm error syscall open
+2025-10-19 18:00:35 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:35 +08:00: npm error errno -2
+2025-10-19 18:00:35 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:35 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:35 +08:00: 2025-10-19 18:00:35 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_35_593Z-debug-0.log
+2025-10-19 18:00:35 +08:00: npm error code ENOENT
+2025-10-19 18:00:35 +08:00: npm error syscall open
+2025-10-19 18:00:35 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:35 +08:00: npm error errno -2
+2025-10-19 18:00:35 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:35 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:35 +08:00: 2025-10-19 18:00:35 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_35_690Z-debug-0.log
+2025-10-19 18:00:35 +08:00: npm error code ENOENT
+2025-10-19 18:00:35 +08:00: npm error syscall open
+2025-10-19 18:00:35 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:35 +08:00: npm error errno -2
+2025-10-19 18:00:35 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:35 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:35 +08:00: 2025-10-19 18:00:35 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_35_785Z-debug-0.log
+2025-10-19 18:00:35 +08:00: npm error code ENOENT
+2025-10-19 18:00:35 +08:00: npm error syscall open
+2025-10-19 18:00:35 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:35 +08:00: npm error errno -2
+2025-10-19 18:00:35 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:35 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:35 +08:00: 2025-10-19 18:00:35 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_35_882Z-debug-0.log
+2025-10-19 18:00:35 +08:00: npm error code ENOENT
+2025-10-19 18:00:35 +08:00: npm error syscall open
+2025-10-19 18:00:35 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:35 +08:00: npm error errno -2
+2025-10-19 18:00:35 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:35 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:35 +08:00: 2025-10-19 18:00:35 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_35_975Z-debug-0.log
+2025-10-19 18:00:36 +08:00: npm error code ENOENT
+2025-10-19 18:00:36 +08:00: npm error syscall open
+2025-10-19 18:00:36 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:36 +08:00: npm error errno -2
+2025-10-19 18:00:36 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:36 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:36 +08:00: 2025-10-19 18:00:36 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_36_072Z-debug-0.log
+2025-10-19 18:00:36 +08:00: npm error code ENOENT
+2025-10-19 18:00:36 +08:00: npm error syscall open
+2025-10-19 18:00:36 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:36 +08:00: npm error errno -2
+2025-10-19 18:00:36 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:36 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:36 +08:00: 2025-10-19 18:00:36 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_36_171Z-debug-0.log
+2025-10-19 18:00:36 +08:00: npm error code ENOENT
+2025-10-19 18:00:36 +08:00: npm error syscall open
+2025-10-19 18:00:36 +08:00: npm error path /Users/agnarsong/Work/Pow/Tools/BitVault/package.json
+2025-10-19 18:00:36 +08:00: npm error errno -2
+2025-10-19 18:00:36 +08:00: npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/Users/agnarsong/Work/Pow/Tools/BitVault/package.json'
+2025-10-19 18:00:36 +08:00: npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+2025-10-19 18:00:36 +08:00: 2025-10-19 18:00:36 +08:00: npm error A complete log of this run can be found in: /Users/agnarsong/.npm/_logs/2025-10-19T10_00_36_267Z-debug-0.log

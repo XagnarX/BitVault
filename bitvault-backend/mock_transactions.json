@@ -1,0 +1,400 @@
+{
+  "bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20": [
+    {
+      "type": "airdrop",
+      "amount": 10.3,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-09T08:00:00Z"
+    },
+    {
+      "type": "redeem",
+      "amount": 150.0,
+      "currency": "vBTC",
+      "direction": "out",
+      "description": "到期赎回 - BTC Staking Pro",
+      "created_at": "2025-11-07T10:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 10.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-02T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 4.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-31T08:00:00Z"
+    },
+    {
+      "type": "swap",
+      "amount": 50.5,
+      "currency": "BTC",
+      "direction": "in",
+      "description": "Swap交易 - vBTC to BTC",
+      "created_at": "2025-10-29T16:30:05Z"
+    },
+    {
+      "type": "swap",
+      "amount": 50.0,
+      "currency": "vBTC",
+      "direction": "out",
+      "description": "Swap交易 - vBTC to BTC",
+      "created_at": "2025-10-29T16:30:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 10.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-26T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 5.1,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-23T08:00:00Z"
+    },
+    {
+      "type": "stake",
+      "amount": 200.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押 - Long-term Staking",
+      "created_at": "2025-10-21T14:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 5.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-25T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 5.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-30T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 5.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-04T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 6.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-09T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 5.3,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-16T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 5.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-11T08:00:00Z"
+    },
+    {
+      "type": "stake",
+      "amount": 88.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押 - 1年期",
+      "created_at": "2024-08-31T10:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 3.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2024-09-15T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 3.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2024-10-15T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 2.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2024-11-15T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 2.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-08-15T08:00:00Z"
+    }
+  ],
+  "tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx": [
+    {
+      "type": "airdrop",
+      "amount": 15.7,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-09T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 16.1,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-02T08:00:00Z"
+    },
+    {
+      "type": "swap",
+      "amount": 100.0,
+      "currency": "vBTC",
+      "direction": "out",
+      "description": "Swap交易 - vBTC to ETH",
+      "created_at": "2025-10-31T15:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 15.9,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-26T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 16.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-19T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 15.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-12T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 16.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-05T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 15.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-09-28T08:00:00Z"
+    },
+    {
+      "type": "stake",
+      "amount": 500.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押 - Premium Staking",
+      "created_at": "2025-09-21T10:00:00Z"
+    }
+  ],
+  "bc1pyw6u74vxvz3jv23ln9m70x7s3947t4jwywfvkuyc0lha080lgrnsxca3dw": [
+    {
+      "type": "airdrop",
+      "amount": 10.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-06T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 10.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-11-03T08:00:00Z"
+    },
+    {
+      "type": "withdraw",
+      "amount": 50.0,
+      "currency": "vBTC",
+      "direction": "out",
+      "description": "提现 - 提取收益",
+      "created_at": "2025-11-01T14:30:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 10.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-30T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 11.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-27T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 11.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-24T08:00:00Z"
+    },
+    {
+      "type": "swap",
+      "amount": 30.5,
+      "currency": "BTC",
+      "direction": "in",
+      "description": "Swap交易 - vBTC to BTC",
+      "created_at": "2025-10-22T16:30:05Z"
+    },
+    {
+      "type": "swap",
+      "amount": 30.0,
+      "currency": "vBTC",
+      "direction": "out",
+      "description": "Swap交易 - vBTC to BTC",
+      "created_at": "2025-10-22T16:30:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 11.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-21T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 10.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-18T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 10.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-15T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 10.2,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-12T08:00:00Z"
+    },
+    {
+      "type": "stake",
+      "amount": 300.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押 - Standard Staking",
+      "created_at": "2025-10-10T12:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 6.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-10-05T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 6.3,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-09-30T08:00:00Z"
+    },
+    {
+      "type": "stake",
+      "amount": 200.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押 - 1年期",
+      "created_at": "2024-08-31T10:30:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 2.5,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2024-09-15T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 2.8,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2024-10-20T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 3.0,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2024-11-25T08:00:00Z"
+    },
+    {
+      "type": "airdrop",
+      "amount": 2.7,
+      "currency": "vBTC",
+      "direction": "in",
+      "description": "质押收益 - 每日空投",
+      "created_at": "2025-01-15T08:00:00Z"
+    }
+  ]
+}

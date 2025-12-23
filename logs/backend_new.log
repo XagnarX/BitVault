@@ -1,0 +1,39 @@
+2025/11/11 18:15:33 ✅ Loaded mock transactions from mock_transactions.json
+2025/11/11 18:15:33    📍 bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20: 12 transactions
+2025/11/11 18:15:33    📍 tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx: 9 transactions
+2025/11/11 18:15:33 ✅ Loaded mock balance config: bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20 -> vBTC=808.81800000, matured=99.90000000, pending=708.91800000
+2025/11/11 18:15:33 ✅ Loaded mock balance config: tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx -> vBTC=666.60000000, matured=50.50000000, pending=30.30000000
+2025/11/11 18:15:33 Starting BitVault Backend (Mock Mode: true)
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health                   --> main.setupRoutes.func1 (4 handlers)
+✅ Initialized mock user: tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx (ID: 1)
+   - vBTC Balance: 666.60000000
+   - Matured Returns: 50.50000000 BTC
+   - Pending Returns: 30.30000000 BTC
+   - Initialized 9 mock transactions
+✅ Initialized mock user: bc1p62utmdayuygjacc426p9gu9hag0n6ptuxglfknx7gntclpuaxw3sqh9g20 (ID: 2)
+   - vBTC Balance: 808.81800000
+   - Matured Returns: 99.90000000 BTC
+   - Pending Returns: 708.91800000 BTC
+   - Initialized 12 mock transactions
+[GIN-debug] GET    /api/v1/auth/message      --> bitvault-backend/internal/api.(*AuthHandler).GetMessage-fm (4 handlers)
+[GIN-debug] POST   /api/v1/auth/login        --> bitvault-backend/internal/api.(*AuthHandler).Login-fm (4 handlers)
+[GIN-debug] GET    /api/v1/metrics/realtime  --> bitvault-backend/internal/api.(*MetricsHandler).GetRealtime-fm (4 handlers)
+[GIN-debug] GET    /api/v1/defi/protocols    --> bitvault-backend/internal/api.(*DeFiHandler).GetProtocols-fm (4 handlers)
+[GIN-debug] POST   /api/v1/stake             --> bitvault-backend/internal/api.(*StakeHandler).CreateStake-fm (5 handlers)
+[GIN-debug] GET    /api/v1/stake/balance     --> bitvault-backend/internal/api.(*StakeHandler).GetBalance-fm (5 handlers)
+[GIN-debug] GET    /api/v1/stake/history     --> bitvault-backend/internal/api.(*StakeHandler).GetHistory-fm (5 handlers)
+[GIN-debug] GET    /api/v1/stake/:id         --> bitvault-backend/internal/api.(*StakeHandler).GetDetail-fm (5 handlers)
+[GIN-debug] POST   /api/v1/withdrawal        --> bitvault-backend/internal/api.(*WithdrawalHandler).CreateWithdrawal-fm (5 handlers)
+[GIN-debug] GET    /api/v1/withdrawal/history --> bitvault-backend/internal/api.(*WithdrawalHandler).GetHistory-fm (5 handlers)
+[GIN-debug] GET    /api/v1/transactions/history --> bitvault-backend/internal/api.(*TransactionHandler).GetHistory-fm (5 handlers)
+2025/11/11 18:15:33 Routes initialized successfully
+2025/11/11 18:15:33 Server starting on port 10112...
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :10112
